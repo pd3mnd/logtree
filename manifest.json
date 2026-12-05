@@ -1,0 +1,11 @@
+{
+  "name": "LogTree",
+  "short_name": "LogTree",
+  "description": "極簡本機聊天、生活紀錄與角色插卡工具（零外部 CDN）",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f7f4",
+  "theme_color": "#1f3a32",
+  "lang": "zh-Hant"
+}
