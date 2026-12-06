@@ -4,7 +4,7 @@
 
 Live Site: [https://pd3mnd.github.io/logtree/](https://pd3mnd.github.io/logtree/)
 
-LogTree 是一款支援五語系（繁體中文、简体中文、日本語、English、한국어）即時切換、主打「零外部 CDN、純離線安全架構」的森系極簡 AI 陪伴與生活紀錄工具。選擇繁體中文時可啟用嚴格台灣用語過濾，確保輸出自然在地。
+LogTree 是一款支援五語系（繁體中文、简体中文、日本語、English、한국어）即時切換、主打「零外部 CDN、純離線安全架構」的森系極簡 AI 陪伴與生活紀錄工具（目前版本：**v1.2.3**）。版本差異與各平台安裝執行教學請見 [INSTALL.md](./INSTALL.md)，版本更新歷程請見 [CHANGELOG.md](./CHANGELOG.md)。選擇繁體中文時可啟用嚴格台灣用語過濾，確保輸出自然在地。
 
 介面依日常使用頻率整合為四大核心：支援單人與多人關係群組互動（單次連線即可多位成員接力對話）；無痛匯入多人卡與時刻表，支援固定週課表、輪值排休與寒暑假覆寫，只抽取當日作息送給模型，更貼近現實又大幅省 Token；底部單行、雙擊全螢幕的動態牆支援 @ 標記角色、文字與表格附檔討論及表情回應；生活手帳涵蓋身心體感、運動快選、電影、追星、遊戲、行事曆匯入與獨立現實記帳（經期與開支預設私密）。另內建隱藏式插卡中心，支援 AES-GCM 防窺加密封裝與跨裝置端對端加密同步。
 
@@ -72,13 +72,10 @@ LogTree 是一個可完全離線運作的單檔網頁應用程式，同時結合
 
 * 獨立雲端硬碟備份：另提供 Google Drive 與 Dropbox 的 OAuth 2.0 帳號登入／登出與手動 Access Token 上傳下載備份。
 
-### 快速開始與部署
+### 下載、安裝與更新紀錄
 
-1. 線上直接使用：開啟 [https://pd3mnd.github.io/logtree/](https://pd3mnd.github.io/logtree/) 即可使用，透過手機或電腦瀏覽器「加到主畫面／安裝應用程式」即可作為離線 PWA 運作。
-
-2. 本機或自行部署：可從 [https://github.com/pd3mnd/logtree](https://www.google.com/search?q=https://github.com/pd3mnd/logtree) 下載 `index.html`、`manifest.json` 與 `sw.js` 本機開啟或自行部署至任意 HTTPS 靜態空間。
-
-3. 連線真實 AI：前往「設定 → AI 連線設定」，填入 Gemini API、OpenAI 相容端點，或透過預留的 `window.AndroidAICore` 介面於 Android WebView 封裝環境中連接裝置端模型。
+* 各平台版本差異（Windows 一鍵安裝版、Windows 綠色免安裝版、Android Pixel APK、離線網頁版）與完整安裝執行教學，請參閱獨立文件：[INSTALL.md](./INSTALL.md)。
+* 各版本功能修正與開發進度，請參閱：[CHANGELOG.md](./CHANGELOG.md)。
 
 ## 简体中文
 
@@ -136,13 +133,10 @@ LogTree 是一款可完全离线运行的单文件网页应用，融合 AI 角�
 
 * 独立云盘备份：另提供 Google Drive 与 Dropbox 的 OAuth 2.0 账号登录／登出及手动 Access Token 上传下载备份。
 
-### 快速开始与部署
+### 下载、安装与更新日志
 
-1. 在线直接使用：访问 [https://pd3mnd.github.io/logtree/](https://pd3mnd.github.io/logtree/) 即可体验，通过手机或电脑浏览器“添加到主屏幕／安装应用”即可作为离线 PWA 运行。
-
-2. 本地或自行部署：可从 [https://github.com/pd3mnd/logtree](https://www.google.com/search?q=https://github.com/pd3mnd/logtree) 下载 `index.html`、`manifest.json` 与 `sw.js` 本地打开或自行部署至任意 HTTPS 静态托管服务。
-
-3. 连接真实 AI：在“设置 → AI 连接设置”中填入 Gemini API、OpenAI 兼容接口，或在 Android WebView 封装环境中通过预留的 `window.AndroidAICore` 接口调用端侧模型。
+* 各平台版本差异与完整安装运行说明，请参阅独立文档：[INSTALL.md](./INSTALL.md)。
+* 版本更新历史与开发进度，请参阅：[CHANGELOG.md](./CHANGELOG.md)。
 
 ## 日本語
 
@@ -198,13 +192,10 @@ LogTree は完全オフラインで動作する単一ファイル構成の Web �
 
 * クラウドストレージバックアップ：Google Drive および Dropbox の OAuth 2.0 サインイン／サインアウトと手動アクセストークンによるバックアップに対応しています。
 
-### クイックスタート
+### インストールと更新履歴
 
-1. オンラインですぐ使う：[https://pd3mnd.github.io/logtree/](https://pd3mnd.github.io/logtree/) を開き、ブラウザの「ホーム画面に追加」またはアプリインストールを実行するとオフライン対応 PWA として利用できます。
-
-2. ローカル・セルフホスト：[https://github.com/pd3mnd/logtree](https://www.google.com/search?q=https://github.com/pd3mnd/logtree) から `index.html`、`manifest.json`、`sw.js` を取得してローカル実行や独自の HTTPS 環境へ配置できます。
-
-3. AI 接続：「設定」から Gemini API、OpenAI 互換エンドポイント、または Android WebView ブリッジ（`window.AndroidAICore`）を選択して接続します。
+* 各プラットフォーム版の違いとインストール・起動手順は専用ドキュメント [INSTALL.md](./INSTALL.md) をご覧ください。
+* バージョンごとの変更履歴は [CHANGELOG.md](./CHANGELOG.md) をご覧ください。
 
 ## English
 
@@ -260,13 +251,10 @@ LogTree is a single-file, offline-first web application that combines AI charact
 
 * Separate Cloud Drive Backup: Supports Google Drive and Dropbox upload/download via OAuth 2.0 sign-in/sign-out or manual access tokens.
 
-### Quick Start and Deployment
+### Installation & Changelog
 
-1. Try Online (PWA): Open [https://pd3mnd.github.io/logtree/](https://pd3mnd.github.io/logtree/) directly in your browser and select "Add to Home Screen" or "Install App" for full offline PWA support.
-
-2. Self-Hosting: Download `index.html`, `manifest.json`, and `sw.js` from [https://github.com/pd3mnd/logtree](https://www.google.com/search?q=https://github.com/pd3mnd/logtree) to run locally or host on your own HTTPS static site.
-
-3. Connecting AI Models: Configure a Gemini API key, an OpenAI-compatible endpoint, or wrap `index.html` in an Android WebView APK injecting `window.AndroidAICore` for on-device inference.
+* For edition differences (Windows Installer, Windows Portable ZIP, Android Pixel APK ZIP, Offline Web PWA) and step-by-step setup instructions, see [INSTALL.md](./INSTALL.md).
+* For full release notes and development history, see [CHANGELOG.md](./CHANGELOG.md).
 
 ## 한국어
 
@@ -322,10 +310,7 @@ LogTree는 완전 오프라인으로 동작하는 단일 파일 웹 애플리케
 
 * 독립 클라우드 백업: Google Drive 및 Dropbox의 OAuth 2.0 계정 로그인／로그아웃과 수동 액세스 토큰 업·다운로드를 지원합니다.
 
-### 빠른 시작 및 배포
+### 설치 안내 및 변경 이력
 
-1. 온라인 바로 실행 (PWA): 브라우저에서 [https://pd3mnd.github.io/logtree/](https://pd3mnd.github.io/logtree/) 에 접속한 뒤 '홈 화면에 추가' 또는 앱 설치를 선택하면 오프라인 PWA로 사용할 수 있습니다.
-
-2. 로컬 및 자체 배포: [https://github.com/pd3mnd/logtree](https://www.google.com/search?q=https://github.com/pd3mnd/logtree) 에서 `index.html`, `manifest.json`, `sw.js`를 내려받아 로컬에서 열거나 직접 HTTPS 정적 호스팅에 배포할 수 있습니다.
-
-3. 실제 AI 연결: '설정'에서 Gemini API, OpenAI 호환 엔드포인트 또는 Android WebView 브리지(`window.AndroidAICore`)를 연결해 사용할 수 있습니다.
+* 플랫폼별 버전 차이 및 설치·실행 방법은 별도 문서인 [INSTALL.md](./INSTALL.md)를 참고해 주세요.
+* 버전별 업데이트 내역은 [CHANGELOG.md](./CHANGELOG.md)에서 확인할 수 있습니다.
